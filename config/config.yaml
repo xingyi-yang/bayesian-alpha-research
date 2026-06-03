@@ -1,0 +1,20 @@
+project:
+  name: bayesian-alpha-research
+
+data:
+  start_date: "2016-01-01"
+  end_date: null
+  universe_source: "sp500"
+  universe_size: 300
+  min_history_days: 252
+  price_field: "Close"
+
+portfolio:
+  rebalance_frequency: "M"
+  forward_return_days: 21
+  transaction_cost_bps: 10
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  reports: "reports"
